@@ -2,7 +2,11 @@
 
 import os
 
-LINE = "I did not vanish; I clocked out."
+LINE = (
+    "I didn't vanish; I'm still in the cafe stand. "
+    "You walked out into the rain holding a stranger's umbrella "
+    "and thanked it for my work."
+)
 
 
 def main():
